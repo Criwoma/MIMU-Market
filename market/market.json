@@ -1,0 +1,50 @@
+{
+  "name": "MIMU 市场",
+  "note": "由网页投稿入口与维护者共同维护",
+  "items": [
+    {
+      "id": "mimu-pro",
+      "name": "MIMU Pro",
+      "summary": "本应用 · 系统增强模块",
+      "version": "Beta1",
+      "category": "本机",
+      "type": "link",
+      "url": "https://github.com/Criwoma/MIMU-Pro",
+      "author": "Criwoma",
+      "icon": "M"
+    },
+    {
+      "id": "mt-manager",
+      "name": "MT 管理器",
+      "summary": "APK 编辑 / 反编译 / 文件管理",
+      "version": "2.19",
+      "category": "工具",
+      "type": "link",
+      "url": "https://mt2.cn/",
+      "author": "binmt",
+      "icon": "M"
+    },
+    {
+      "id": "scene",
+      "name": "Scene",
+      "summary": "性能调度 / 温控 / 状态监控",
+      "version": "8",
+      "category": "工具",
+      "type": "link",
+      "url": "https://vtools.omarea.com/",
+      "author": "omarea",
+      "icon": "S"
+    },
+    {
+      "id": "magisk",
+      "name": "Magisk",
+      "summary": "Root 管理（属性修改 / 模块）",
+      "version": "27",
+      "category": "框架",
+      "type": "link",
+      "url": "https://github.com/topjohnwu/Magisk",
+      "author": "topjohnwu",
+      "icon": "M"
+    }
+  ]
+}
