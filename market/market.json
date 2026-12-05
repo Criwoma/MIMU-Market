@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "id": "mimu-pro",
-      "name": "MIMU Pro",
-      "summary": "本应用 · 系统增强模块",
-      "version": "Beta1",
-      "category": "本机",
-      "type": "link",
-      "url": "https:\/\/github.com\/Criwoma\/MIMU-Pro",
-      "author": "Criwoma",
-      "icon": "M"
-    },
-    {
       "id": "mt-manager",
       "name": "MT 管理器",
       "summary": "APK 编辑 \/ 反编译 \/ 文件管理",
