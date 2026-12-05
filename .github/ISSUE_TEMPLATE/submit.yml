@@ -1,0 +1,68 @@
+name: 投稿
+description: 提交应用 / 插件 / 主题到 MIMU 市场。审核通过后才会出现在应用里。
+title: "[投稿] "
+labels: ["投稿"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        填完提交即可，**通过审核后才会出现在应用的市场里**，被拒会在这里说明原因。
+        安装包请自备直链（网盘、GitHub Release 等）—— 这里不接受上传文件。
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      description: 显示在清单里的名字
+      placeholder: 例如：计时插件
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: 一句话简介
+      description: 一句话说清它是做什么的，40 字以内
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options:
+        - 应用
+        - 插件
+        - 主题
+        - 工具
+        - 游戏
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者署名
+      placeholder: 昵称或 GitHub 用户名
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 下载直链
+      description: 以 http(s) 开头。只有网页的话就填网页地址
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: 类型
+      options:
+        - 应用安装包（apk）
+        - 网页链接（link）
+    validations:
+      required: true
