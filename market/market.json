@@ -32,6 +32,18 @@
       "url": "https:\/\/github.com\/topjohnwu\/Magisk",
       "author": "topjohnwu",
       "icon": "M"
+    },
+    {
+      "id": "pmxak8capdb522",
+      "name": "测试",
+      "summary": "测试",
+      "version": "测试",
+      "category": "应用",
+      "type": "apk",
+      "url": "https:\/\/raw.githubusercontent.com\/Criwoma\/MIMU-Market\/main\/market\/apk\/smxajqdco14e5d.apk",
+      "author": "测试",
+      "icon": "测",
+      "updatedAt": 1796484070465
     }
   ]
 }
