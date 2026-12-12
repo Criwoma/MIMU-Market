@@ -45,6 +45,18 @@
       "author": "Admin",
       "icon": "合",
       "updatedAt": 1797036151589
+    },
+    {
+      "id": "pmxjpzrka1b430",
+      "name": "验证用条目-请勿通过",
+      "summary": "审核台耗时实测用的临时投稿，测完会关掉",
+      "version": "1.0",
+      "category": "工具",
+      "type": "link",
+      "url": "https:\/\/example.com\/verify.apk",
+      "author": "验证",
+      "icon": "验",
+      "updatedAt": 1797037943626
     }
   ]
 }
