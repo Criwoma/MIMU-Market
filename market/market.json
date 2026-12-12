@@ -45,18 +45,6 @@
       "author": "Admin",
       "icon": "合",
       "updatedAt": 1797036151589
-    },
-    {
-      "id": "pmxjq74ka47f9a",
-      "name": "端到端验证条目",
-      "summary": "用于验证通过流程是否一次成功",
-      "version": "2.0",
-      "category": "工具",
-      "type": "link",
-      "url": "https:\/\/example.com\/e2e.apk",
-      "author": "验证",
-      "icon": "端",
-      "updatedAt": 1797038287066
     }
   ]
 }
