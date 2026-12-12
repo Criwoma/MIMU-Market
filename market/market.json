@@ -3,22 +3,22 @@
     {
       "id": "mt-manager",
       "name": "MT 管理器",
-      "summary": "APK 编辑 / 反编译 / 文件管理",
+      "summary": "APK 编辑 \/ 反编译 \/ 文件管理",
       "version": "2.19",
       "category": "工具",
       "type": "link",
-      "url": "https://mt2.cn/",
+      "url": "https:\/\/mt2.cn\/",
       "author": "binmt",
       "icon": "M"
     },
     {
       "id": "magisk",
       "name": "Magisk",
-      "summary": "Root 管理（属性修改 / 模块）",
+      "summary": "Root 管理（属性修改 \/ 模块）",
       "version": "27",
       "category": "框架",
       "type": "link",
-      "url": "https://github.com/topjohnwu/Magisk",
+      "url": "https:\/\/github.com\/topjohnwu\/Magisk",
       "author": "topjohnwu",
       "icon": "M"
     },
@@ -29,7 +29,7 @@
       "version": "测试",
       "category": "应用",
       "type": "apk",
-      "url": "https://raw.githubusercontent.com/Criwoma/MIMU-Market/main/market/apk/smxajqdco14e5d.apk",
+      "url": "https:\/\/raw.githubusercontent.com\/Criwoma\/MIMU-Market\/main\/market\/apk\/smxajqdco14e5d.apk",
       "author": "测试",
       "icon": "测",
       "updatedAt": 1796484070465
@@ -41,7 +41,7 @@
       "version": "4.1.5",
       "category": "应用",
       "type": "apk",
-      "url": "https://raw.githubusercontent.com/Criwoma/MIMU-Market/main/market/apk/smxakxh8t1db9.apk",
+      "url": "https:\/\/raw.githubusercontent.com\/Criwoma\/MIMU-Market\/main\/market\/apk\/smxakxh8t1db9.apk",
       "author": "Admin",
       "icon": "合",
       "updatedAt": 1797036151589
@@ -53,10 +53,22 @@
       "version": "来了",
       "category": "应用",
       "type": "apk",
-      "url": "https://raw.githubusercontent.com/Criwoma/MIMU-Market/main/market/apk/smxbqvce14cd5c.apk",
+      "url": "https:\/\/raw.githubusercontent.com\/Criwoma\/MIMU-Market\/main\/market\/apk\/smxbqvce14cd5c.apk",
       "author": "来了",
       "icon": "来",
       "updatedAt": 1797036597552
+    },
+    {
+      "id": "pmxjq74ka47f9a",
+      "name": "端到端验证条目",
+      "summary": "用于验证通过流程是否一次成功",
+      "version": "2.0",
+      "category": "工具",
+      "type": "link",
+      "url": "https:\/\/example.com\/e2e.apk",
+      "author": "验证",
+      "icon": "端",
+      "updatedAt": 1797038287066
     }
   ]
 }
