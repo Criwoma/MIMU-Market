@@ -47,18 +47,6 @@
       "updatedAt": 1797036151589
     },
     {
-      "id": "pmxjp6wxc6ad45",
-      "name": "来了",
-      "summary": "来了",
-      "version": "来了",
-      "category": "应用",
-      "type": "apk",
-      "url": "https:\/\/raw.githubusercontent.com\/Criwoma\/MIMU-Market\/main\/market\/apk\/smxbqvce14cd5c.apk",
-      "author": "来了",
-      "icon": "来",
-      "updatedAt": 1797036597552
-    },
-    {
       "id": "pmxjpp0e2c78d5",
       "name": "测试条目-验证后删除",
       "summary": "审核台按钮验证用的临时条目，验证结束会从清单里移除",
