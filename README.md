@@ -58,3 +58,7 @@ MIMU Pro 的应用与工具清单。客户端从本仓库的 `market/market.json
 
 维护者直接编辑 `market/market.json` 提交即可。客户端有缓存，
 改完最多几分钟生效，不用发版。
+
+## 许可协议
+
+本项目采用 **MIT + No Capture License 1.1（MITNC-1.1）** 发布，全文见 [LICENSE](LICENSE)。
