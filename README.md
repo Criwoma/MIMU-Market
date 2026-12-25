@@ -61,4 +61,8 @@ MIMU Pro 的应用与工具清单。客户端从本仓库的 `market/market.json
 
 ## 许可协议
 
-本项目采用 **MIT + No Capture License 1.1（MITNC-1.1）** 发布，全文见 [LICENSE](LICENSE)。
+本项目以 **GNU GPL v3** 为基础发布，并附加 **AI 使用限制**（基于 MITNC，包含对 Anthropic / Claude 及同类行为的排除条款）。
+
+- 基础许可全文：[LICENSE](LICENSE)
+- AI 限制附加条款：[AI-RESTRICTION.md](AI-RESTRICTION.md)
+- 说明：GPLv3 不允许附加进一步限制，因此“GPLv3 + AI 限制”属于非标准自定义许可（Source-Available），不是纯 GPLv3。
